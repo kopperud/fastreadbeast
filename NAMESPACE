@@ -1,0 +1,4 @@
+useDynLib(fastreadbeast, .registration = TRUE)
+export(read_beast)
+export(read_beast_string)
+export(as_treedata_fb)
