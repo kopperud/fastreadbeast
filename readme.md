@@ -4,6 +4,8 @@ This is a vibe-coded translation of two functions in the R-package `treeio`, so 
 
 ## Installation
 
+Installing the package from source requires the rust compiler toolchain
+
 ```R
 remotes::install_github("kopperud/fastreadbeast")
 ```
