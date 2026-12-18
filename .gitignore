@@ -1,0 +1,2 @@
+**/*.so
+fastreadbeast/src/rust/target/**.*
